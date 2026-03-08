@@ -72,10 +72,11 @@ Tensor Shape: [1, 1, 28, 28]
 
 ## Project Structure
 
-digit-classifier
+```
+digit-classifier/
 │
 ├── model.py
 ├── gui_app.py
 ├── mnist_tiny_plus_quantized.pth
-├── README.md
-
+└── README.md
+```
